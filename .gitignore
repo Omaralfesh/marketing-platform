@@ -1,0 +1,17 @@
+# Data directories
+data
+
+#ignore venv
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+__pycache__/
+notebooks/.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
