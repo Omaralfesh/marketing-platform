@@ -2,7 +2,7 @@
 data
 
 #ignore venv
-venv/
+/.venv/
 
 # Jupyter Notebook
 .ipynb_checkpoints/
